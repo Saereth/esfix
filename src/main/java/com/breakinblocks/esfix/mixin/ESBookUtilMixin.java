@@ -1,6 +1,7 @@
 package com.breakinblocks.esfix.mixin;
 
 import cn.leolezury.eternalstarlight.common.util.ESBookUtil;
+import com.breakinblocks.esfix.util.CachedProgression;
 import net.minecraft.server.level.ServerLevel;
 import org.spongepowered.asm.mixin.Mixin;
 import org.spongepowered.asm.mixin.Unique;
@@ -32,8 +33,8 @@ public class ESBookUtilMixin {
         long currentTime = System.currentTimeMillis();
 
         CachedProgression cached = esfix$progressionCache.get(level);
-        if (cached != null && (currentTime - cached.timestamp) < CACHE_DURATION_MS) {
-            cir.setReturnValue(cached.progressions);
+        if (cached != null && (currentTime - cached.timestamp()) < CACHE_DURATION_MS) {
+            cir.setReturnValue(cached.progressions());
             return;
         }
     }
@@ -47,7 +48,4 @@ public class ESBookUtilMixin {
             esfix$progressionCache.put(level, new CachedProgression(result, System.currentTimeMillis()));
         }
     }
-
-    @Unique
-    private record CachedProgression(Map<String, Boolean> progressions, long timestamp) {}
 }
