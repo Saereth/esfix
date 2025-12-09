@@ -1,4 +1,4 @@
-package com.ftbteam.esfix;
+package com.breakinblocks.esfix;
 
 import net.neoforged.bus.api.IEventBus;
 import net.neoforged.fml.common.Mod;

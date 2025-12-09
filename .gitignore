@@ -1,28 +1,36 @@
 # Gradle
-.gradle/
-build/
-out/
+gradle
+.gradle
 
-# IDE
-.idea/
-*.iml
-*.ipr
-*.iws
-.project
-.classpath
-.settings/
-*.launch
+# IntelliJ
+.idea
+BloodMagic.iml
+BloodMagic.ipr
+BloodMagic.iws
+
+# general
+build
+run
+run-data
+run-server
+src/generated/resources/.cache
+
+# Visual Studio Code
 .vscode/
+docs/
+# Local History for Visual Studio Code
+.history/
 
-# Runtime
-run/
-runs/
-logs/
+# Built Visual Studio Code Extensions
+*.vsix
 
-# OS
-.DS_Store
-Thumbs.db
+# Ignore markdown files in root except README and CONTRIBUTIONS
+/*.md
+!/[Rr][Ee][Aa][Dd][Mm][Ee].[Mm][Dd]
+!/CONTRIBUTIONS.MD
 
-# Build artifacts
-*.jar
-!gradle/wrapper/gradle-wrapper.jar
+
+# Ignore Python files as they are generally untility scripts unrelated to the project
+*.py
+
+libs/eternalstarlight.jar

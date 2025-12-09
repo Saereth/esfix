@@ -1,4 +1,4 @@
-package com.ftbteam.esfix.mixin;
+package com.breakinblocks.esfix.mixin;
 
 import cn.leolezury.eternalstarlight.common.util.ESBookUtil;
 import net.minecraft.server.level.ServerPlayer;
