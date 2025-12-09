@@ -33,6 +33,6 @@ side = "BOTH"
 [[dependencies.${mod_id}]]
 modId = "eternal_starlight"
 type = "required"
-versionRange = "*"
+versionRange = "[0,0.6.0)"
 ordering = "AFTER"
 side = "BOTH"
