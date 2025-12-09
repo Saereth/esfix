@@ -24,9 +24,10 @@ docs/
 # Built Visual Studio Code Extensions
 *.vsix
 
-# Ignore markdown files in root except README and CONTRIBUTIONS
+# Ignore markdown files in root except README, LICENSE, and CONTRIBUTIONS
 /*.md
 !/[Rr][Ee][Aa][Dd][Mm][Ee].[Mm][Dd]
+!/LICENSE.md
 !/CONTRIBUTIONS.MD
 
 
